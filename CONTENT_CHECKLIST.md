@@ -1,43 +1,42 @@
-# Danh s�ch vi?c c?n l�m � website Kem Tr�ng Ti?n
+# Danh sách việc cần làm — website Kem Tràng Tiền
 
-## 1. Ch?t n?i dung v� b?ng ch?ng
-- [ ] T?p h?p to�n b? t�i li?u nh�m mu?n ��a l�n web; ��nh d?u ��u l� ngu?n g?c, ��u l� n?i dung di?n gi?i c?a nh�m.
-- [ ] V?i t?ng d? ki?n, ghi: c�u c?n ��ng, ngu?n g?c, ��?ng d?n/trang, ng�y xu?t b?n ho?c truy c?p, ng�y nh�m ki?m tra, ng�?i ki?m tra.
-- [ ] Ph�n lo?i nh?n: t� li?u l?ch s?, ?nh hi?n nay, th�ng tin doanh nghi?p, b�o ch�, �? xu?t/? ki?n c?a nh�m.
-- [ ] �?i chi?u c�c m?c l?ch s? b?ng �t nh?t m?t ngu?n ��ng tin; kh�ng tr?n c�c giai �o?n ho?c bi?n l?i k? ch�a x�c minh th�nh tr�ch d?n.
-- [ ] X�c minh ri�ng tr?ng th�i c?a h�ng 35 Tr�ng Ti?n v� c�c �i?m b�n �ang ho?t �?ng ngay tr�?c khi ��ng; th�ng tin c? ph?i ghi r? m?c th?i gian.
-- [ ] L�m r? s? kh�c nhau gi?a c?a h�ng, �i?m b�n, �?i l? v� nh�?ng quy?n; kh�ng g?p s? li?u t? c�c ngu?n/th?i �i?m kh�c nhau.
+## 1. Chốt nội dung và bằng chứng
+- [ ] Tập hợp toàn bộ tài liệu nhóm muốn đưa lên web; đánh dấu đâu là nguồn gốc, đâu là nội dung diễn giải của nhóm.
+- [ ] Với từng dữ kiện, ghi: câu cần đăng, nguồn gốc, đường dẫn/trang, ngày xuất bản hoặc truy cập, ngày nhóm kiểm tra, người kiểm tra.
+- [ ] Phân loại nhãn: tư liệu lịch sử, ảnh hiện nay, thông tin doanh nghiệp, báo chí, đề xuất/ý kiến của nhóm.
+- [ ] Đối chiếu các mốc lịch sử bằng ít nhất một nguồn đáng tin; không trộn các giai đoạn hoặc biến lời kể chưa xác minh thành trích dẫn.
+- [ ] Xác minh riêng trạng thái cửa hàng 35 Tràng Tiền và các điểm bán đang hoạt động ngay trước khi đăng; thông tin cũ phải ghi rõ mốc thời gian.
+- [ ] Làm rõ sự khác nhau giữa cửa hàng, điểm bán, đại lý và nhượng quyền; không gộp số liệu từ các nguồn/thời điểm khác nhau.
 
-## 2. Thu th?p n?i dung theo trang
-- [ ] **Trang ch?:** l?i gi?i thi?u ng?n, ?nh ch? �?o c� quy?n s? d?ng, 4�6 m?c th?i gian �? ki?m ch?ng, li�n k?t t?i c�u chuy?n v� b?n �?.
-- [ ] **C�u chuy?n th��ng hi?u:** l?ch s? n�m 1958, �?a ch? 35 Tr�ng Ti?n, c�c giai �o?n ph�t tri?n; ?nh x�a�nay c� ch� th�ch v� ni�n �?i.
-- [ ] **S?n ph?m & h��ng v?:** t�n s?n ph?m �ang b�n, ?nh ch�nh h?ng, th�nh ph?n, quy c�ch, d? ?ng, gi� v� ng�y c?p nh?t. N?u ch�a x�c minh, kh�ng tr?nh b�y nh� menu hi?n h�nh.
-- [ ] **Ph? Tr�ng Ti?n:** t�n ph? qua c�c th?i k?, �?a �i?m/c�ng tr?nh, ?nh t� li?u v� ho?t �?ng hi?n nay; ki?m tra ch�o c�c m?c l?ch s?.
-- [ ] **Ph? c? H� N?i:** ph?m vi/khu v?c, ph? ngh?, di t�ch v� tr?i nghi?m; ch? d�ng �i?m �?n, gi? m? c?a, tuy?n �i b? �? ki?m tra.
-- [ ] **B?n �? kh�m ph�:** t�ch l?p ph? Tr�ng Ti?n/khu ph? Ph�p, h? Ho�n Ki?m v� ph? c?; th�m v? tr�, kho?ng c�ch/th?i l�?ng, ng�y x�c minh v� l�u ? �i l?i.
-- [ ] **Th� vi?n t� li?u:** danh m?c ?nh, tr�ch d?n, b�i b�o/t�i li?u; ghi t�c gi? ho?c ��n v?, ng�y, li�n k?t g?c v� t?nh tr?ng gi?y ph�p.
+## 2. Thu thập nội dung theo trang
+- [ ] **Trang chủ:** lời giới thiệu ngắn, ảnh chủ đạo có quyền sử dụng, 4–6 mốc thời gian đã kiểm chứng, liên kết tới câu chuyện và bản đồ.
+- [ ] **Câu chuyện thương hiệu:** lịch sử năm 1958, địa chỉ 35 Tràng Tiền, các giai đoạn phát triển; ảnh xưa–nay có chú thích và niên đại.
+- [ ] **Sản phẩm & hương vị:** tên sản phẩm đang bán, ảnh chính hãng, thành phần, quy cách, dị ứng, giá và ngày cập nhật. Nếu chưa xác minh, không trình bày như menu hiện hành.
+- [ ] **Phố Tràng Tiền:** tên phố qua các thời kỳ, địa điểm/công trình, ảnh tư liệu và hoạt động hiện nay; kiểm tra chéo các mốc lịch sử.
+- [ ] **Phố cổ Hà Nội:** phạm vi/khu vực, phố nghề, di tích và trải nghiệm; chỉ dùng điểm đến, giờ mở cửa, tuyến đi bộ đã kiểm tra.
+- [ ] **Bản đồ khám phá:** tách lớp phố Tràng Tiền/khu phố Pháp, hồ Hoàn Kiếm và phố cổ; thêm vị trí, khoảng cách/thời lượng, ngày xác minh và lưu ý đi lại.
+- [ ] **Thư viện tư liệu:** danh mục ảnh, trích dẫn, bài báo/tài liệu; ghi tác giả hoặc đơn vị, ngày, liên kết gốc và tình trạng giấy phép.
 
-## 3. X�c minh th�ng tin doanh nghi?p v� th�ng tin d? thay �?i
-- [ ] H?i/�?i chi?u v?i k�nh ch�nh th?c v? menu, gi�, �i?m b�n, �?a ch?, quy tr?nh s?n xu?t, ti�u chu?n an to�n v� nguy�n li?u.
-- [ ] Ch? n�u t�n v�ng nguy�n li?u ho?c nh� cung c?p khi c� t�i li?u ��?c ph�p c�ng b?.
-- [ ] X�c minh s� �? s? h?u/ph�p nh�n t? ngu?n ��ng k? ho?c c�ng b? doanh nghi?p t?i ��ng th?i �i?m.
-- [ ] N?u s? d?ng s? li?u kh?o s�t (v� d? t? l? 51%), ghi c? m?u, th?i gian, �?a b�n, ph��ng ph�p, c�u h?i g?c v� ngu?n d? li?u.
-- [ ] Ghi ng�y c?p nh?t c?nh d? li?u �?ng; l?p l?ch r� so�t l?i tr�?c khi chia s? r?ng r?i.
+## 3. Xác minh thông tin doanh nghiệp và thông tin dễ thay đổi
+- [ ] Hỏi/đối chiếu với kênh chính thức về menu, giá, điểm bán, địa chỉ, quy trình sản xuất, tiêu chuẩn an toàn và nguyên liệu.
+- [ ] Chỉ nêu tên vùng nguyên liệu hoặc nhà cung cấp khi có tài liệu được phép công bố.
+- [ ] Xác minh sơ đồ sở hữu/pháp nhân từ nguồn đăng ký hoặc công bố doanh nghiệp tại đúng thời điểm.
+- [ ] Nếu sử dụng số liệu khảo sát (ví dụ tỷ lệ 51%), ghi cỡ mẫu, thời gian, địa bàn, phương pháp, câu hỏi gốc và nguồn dữ liệu.
+- [ ] Ghi ngày cập nhật cạnh dữ liệu động; lập lịch rà soát lại trước khi chia sẻ rộng rãi.
 
-## 4. Quy?n s? d?ng v� bi�n t?p
-- [ ] Xin ph�p ho?c ki?m tra gi?y ph�p cho logo, ?nh s?n ph?m, ?nh c?a h�ng, ?nh l�u tr?, b?n �? v� tr�ch d?n.
-- [ ] Ghi ngu?n ngay g?n d? ki?n/?nh; kh�ng d�ng ?nh c? nh� ?nh hi?n tr?ng.
-- [ ] Ki?m tra ch�nh t? t�n ph?, t�n c�ng tr?nh, ni�n �?i, ch� th�ch ?nh v� li�n k?t.
-- [ ] D�ng ti?ng Vi?t r?, ng?n; n?u l�m b?n ti?ng Anh, nh? ng�?i ki?m tra b?n d?ch.
-- [ ] M?i n?i dung do nh�m suy lu?n/�? xu?t c?n ��?c ghi r? l� nh?n �?nh ho?c �? xu?t, kh�ng g�n cho doanh nghi?p.
+## 4. Quyền sử dụng và biên tập
+- [ ] Xin phép hoặc kiểm tra giấy phép cho logo, ảnh sản phẩm, ảnh cửa hàng, ảnh lưu trữ, bản đồ và trích dẫn.
+- [ ] Ghi nguồn ngay gần dữ kiện/ảnh; không dùng ảnh cũ như ảnh hiện trạng.
+- [ ] Kiểm tra chính tả tên phố, tên công trình, niên đại, chú thích ảnh và liên kết.
+- [ ] Dùng tiếng Việt rõ, ngắn; nếu làm bản tiếng Anh, nhờ người kiểm tra bản dịch.
+- [ ] Mọi nội dung do nhóm suy luận/đề xuất cần được ghi rõ là nhận định hoặc đề xuất, không gán cho doanh nghiệp.
 
-## 5. Ho�n thi?n tr?i nghi?m tr�?c khi c�ng khai
-- [ ] Thay h?nh minh h?a t?m b?ng ?nh ��?c c?p ph�p ho?c h?nh t? thi?t k? ph� h?p.
-- [ ] Thay s� �? kh�i ni?m b?ng b?n �? ch�nh x�c; ghi ch� tuy?n v� ng�y ki?m tra.
-- [ ] Ki?m tra �?c ��?c tr�n �i?n tho?i, n�t menu, c? ch?, t��ng ph?n, li�n k?t v� n?i dung thay th? cho ?nh.
-- [ ] X�a nh?n ��ang ho�n thi?n� sau khi m?c �� �? c� �? n?i dung v� ngu?n.
-- [ ] R� so�t to�n b? d? li?u �?ng v� quy?n h?nh ?nh l?n cu?i tr�?c khi t?o/chia s? m? QR c�ng khai.
+## 5. Hoàn thiện trải nghiệm trước khi công khai
+- [ ] Thay hình minh họa tạm bằng ảnh được cấp phép hoặc hình tự thiết kế phù hợp.
+- [ ] Thay sơ đồ khái niệm bằng bản đồ chính xác; ghi chú tuyến và ngày kiểm tra.
+- [ ] Kiểm tra đọc được trên điện thoại, nút menu, cỡ chữ, tương phản, liên kết và nội dung thay thế cho ảnh.
+- [ ] Xóa nhãn “đang hoàn thiện” sau khi mục đó đã có đủ nội dung và nguồn.
+- [ ] Rà soát toàn bộ dữ liệu động và quyền hình ảnh lần cuối trước khi tạo/chia sẻ mã QR công khai.
 
-## Ghi ch� hi?n tr?ng
-��y l� checklist bi�n t?p �? b?t �?u b? sung n?i dung. B?n web �?u ti�n l� giao di?n t?nh; c�c m?c menu, gi�, b?n �? ch�nh x�c v� d? li?u �i?m b�n ch�a ��?c k?t n?i ho?c x�c minh trong phi�n b?n khung.
-
+## Ghi chú hiện trạng
+Đây là checklist biên tập để bắt đầu bổ sung nội dung. Bản web đầu tiên là giao diện tĩnh; các mục menu, giá, bản đồ chính xác và dữ liệu điểm bán chưa được kết nối hoặc xác minh trong phiên bản khung.
