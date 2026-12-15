@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Kem Tràng Tiền monogram logo">
+  <circle cx="128" cy="128" r="124" fill="#0b4529"/>
+  <circle cx="128" cy="128" r="108" fill="#f7efdf"/>
+  <g transform="rotate(-45 128 128)" fill="none" stroke="#245638" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="102" y="30" width="52" height="112" rx="26"/>
+    <path d="M128 142v45"/>
+  </g>
+  <text x="128" y="160" text-anchor="middle" textLength="174" lengthAdjust="spacingAndGlyphs" fill="#963f2e" font-family="Georgia, 'Times New Roman', serif" font-size="132" font-weight="700">TT</text>
+</svg>
